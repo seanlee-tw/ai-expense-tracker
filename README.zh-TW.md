@@ -2,6 +2,8 @@
 
 # AI 輔助個人記帳工具
 
+> **後繼專案：** [LINE 版 AI 個人記帳系統](https://github.com/seanlee-tw/ai-expense-tracker-line)，導入 Cloudflare Workers、Queues、D1、交易處理改善及獨立帳本 Viewer。本 Repository 保留原始 Telegram 版實作。
+
 這是一個我自己使用的小型記帳工具。
 
 當初製作這個工具，是因為我覺得一般記帳 App 每次都需要手動選擇分類有點麻煩，所以想嘗試讓 AI 自動判斷記帳內容。
@@ -43,4 +45,4 @@ Gemini 會嘗試判斷金額、幣別、分類、付款方式、商家等資料�
 - 指令功能尚未完成
 - AI 自動分類偶爾可能判斷錯誤
 
-之後有時間會再逐步改善。
+本 Repository 保留第一代 Telegram 版，後續的架構與功能改善已移至 [LINE 版](https://github.com/seanlee-tw/ai-expense-tracker-line)。
