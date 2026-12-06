@@ -2,6 +2,8 @@
 
 # AI-Assisted Personal Expense Tracker
 
+> **Successor project:** [LINE Edition](https://github.com/seanlee-tw/ai-expense-tracker-line) — the next generation of this personal expense tracker, with Cloudflare Workers, Queues, D1, improved transaction handling, and a separate ledger viewer. This repository preserves the original Telegram implementation.
+
 A small personal expense-tracking tool that connects Telegram, Google Apps Script, the Gemini API, and Google Sheets.
 
 I originally built this project because I wanted a simpler way to record daily expenses without manually selecting categories every time.
@@ -89,4 +91,4 @@ User access control is not currently implemented and should be added before usin
 
 ## Status
 
-The project is currently functional for my personal use.
+This repository preserves the original Telegram version. The actively used successor is the [LINE Edition](https://github.com/seanlee-tw/ai-expense-tracker-line).
